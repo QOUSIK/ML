@@ -1,0 +1,11 @@
+show_id,type,title,director,cast,country,date_added,release_year,rating,duration,listed_in,description
+s1,Movie,Example Movie 1,Director 1,"Actor A, Actor B",United States,"September 9, 2020",2020,PG,90 min,Comedies,"Sample movie 1"
+s2,TV Show,Example Show 2,Director 2,"Actor C",Canada,"January 1, 2019",2019,TV-MA,"1 Season",Dramas,"Sample show 2"
+s3,Movie,Example Movie 3,Director 3,"Actor D, Actor E",United Kingdom,"March 5, 2018",2018,R,110 min,Action,"Sample movie 3"
+s4,Movie,Example Movie 4,,,India,"July 7, 2021",2021,TV-14,95 min,Romantic Movies,"Sample movie 4"
+s5,TV Show,Example Show 5,Director 5,"Actor F",Australia,"April 12, 2017",2017,TV-MA,"2 Seasons",Comedies,"Sample show 5"
+s6,Movie,Example Movie 6,Director 6,"Actor G",United States,"May 22, 2022",2022,PG-13,100 min,Documentaries,"Sample movie 6"
+s7,Movie,Example Movie 7,Director 7,"Actor H",United States,"February 14, 2016",2016,TV-PG,80 min,Children,"Sample movie 7"
+s8,Movie,Example Movie 8,Director 8,"Actor I",Germany,"December 31, 2015",2015,TV-MA,88 min,Thrillers,"Sample movie 8"
+s9,TV Show,Example Show 9,Director 9,"Actor J",Spain,"August 8, 2020",2020,TV-14,"3 Seasons",Thrillers,"Sample show 9"
+s10,Movie,Example Movie 10,Director 10,"Actor K",France,"June 15, 2019",2019,R,105 min,Action,"Sample movie 10"
